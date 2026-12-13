@@ -1,21 +1,6 @@
 componentalpha = lerp(componentalpha,global.componentactive-0.4,0.4)
 
-if keyboard_check_pressed(vk_f6)
-{
-	room_goto(rm_intro)
-	global.componentactive = false
-	global.pause = false
-	global.drawerview = false
-	global.bombtimer = 60 * (60*3.5)
-}
 
-if keyboard_check_pressed(vk_f7)
-{
-	room_goto(rm_win)
-	global.componentactive = false
-	global.pause = false
-	global.drawerview = false
-}
 global.alldone = alldone()
 
 if room == rm_game

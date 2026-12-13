@@ -55,9 +55,3 @@ draw_set_valign(fa_middle)
 draw_set_font(fnt_menu)
 draw_set_colour(c_white)
 draw_set_alpha(1)
-draw_text(1030,360,string(array_length(cutwires)) + "/" + string(array_length(wirestocut)))
-
-for (var i = 0; i < array_length(wirestocut); ++i) 
-{
-    draw_text(1030,450 + i*32,string(wirestocut[i]))
-}

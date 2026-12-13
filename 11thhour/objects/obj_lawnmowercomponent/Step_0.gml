@@ -8,6 +8,28 @@ if lawnmowertimer == 1200
 {
 	complete = true
 }
+if point_distance(pullposog[0],pullposog[1],pullpos[0],pullpos[1]) > 25
+{
+	if !audio_is_playing(sfx_pull)
+	{
+		audio_play_sound(sfx_pull,0,1)
+	}
+}
+else
+{	
+	if audio_is_playing(sfx_pull)
+	{
+		audio_stop_sound(sfx_pull)
+	}
+}
+if !isactive 
+{
+	if audio_is_playing(sfx_pull)
+	{
+		audio_stop_sound(sfx_pull)
+	}	
+}
+
 /*
 if lawnmowertimer <= 0
 {

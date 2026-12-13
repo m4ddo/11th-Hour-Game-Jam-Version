@@ -16,11 +16,7 @@ if point_in_rectangle(obj_mouse.x,obj_mouse.y,900-75,100-75,900+75,100+75)
 
 draw_sprite_ext(mand_sprite,mand_index,640,360,scale_m[0],scale_m[1],0,c_white,1)
 draw_sprite(spr_fooddesk,0,640,420)
-draw_text(200,200,string(timetillook))
-draw_text(200,232,string(timetilkill))
-draw_text(200,264,string(timetounlook))
-draw_text(200,296,string(currentburger))
-draw_text(200,328,string(currentlayer))
+
 
 draw_sprite(spr_burgerbunbotbut,0,490,500)
 draw_sprite(spr_cornhuskbutton,0,500 + sprite_get_width(spr_cornhuskbutton)+9,500)
