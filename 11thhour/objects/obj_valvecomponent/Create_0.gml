@@ -1,0 +1,13 @@
+complete = true
+progress = 0
+valveangle = 0
+progressvalve = 0
+canmoveleft = false
+count = 0
+isactive = false
+list = []
+hasvalve = true
+valvedone = false
+prevmouseangle = 0
+depth = -200
+isdraggingvalve = false

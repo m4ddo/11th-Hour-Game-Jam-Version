@@ -1,0 +1,10 @@
+depth = -1000
+image_speed = 0.1
+iswiretask = false
+visible = true
+roompos = [0,0]
+wirey = 0
+idwire = 0
+helditem = ""
+helditemspr = spr_null
+pausepos = [0,0]

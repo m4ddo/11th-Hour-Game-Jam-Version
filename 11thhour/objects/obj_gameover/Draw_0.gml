@@ -1,0 +1,8 @@
+draw_set_font(fnt_comicsans)
+draw_set_alpha(1)
+draw_set_colour(c_white)
+draw_set_halign(fa_middle)
+draw_set_valign(fa_center)
+draw_text(640,200,"you died")
+draw_text_ext(640, 360, global.reasondied,50,900)
+draw_text(640, 520, "press space to retry \n press escape to go back to the titlescreen")

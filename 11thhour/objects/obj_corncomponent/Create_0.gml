@@ -1,0 +1,16 @@
+complete = false
+progress = 0
+count = 0
+isactive = false
+list = []
+depth = -200
+scale_m = [2,2]
+timetillook = 30*2
+mand_sprite = spr_mandudesquidward
+mand_index = 0
+timetounlook = 120
+timetilkill = 0
+addedkill = false
+currentburger = 0
+currentlayer = 0
+burgers = [[false,false,false],[false,false,false],[false,false,false]]

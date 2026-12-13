@@ -1,0 +1,12 @@
+complete = false
+progress = 0
+count = 0
+isactive = false
+list = []
+depth = -200
+digitlenght = 4
+neededcode = []
+alarm[0] = 1
+current_code = [0,0,0,0]
+colors = [c_white,c_white,c_white]
+currentpos = 0

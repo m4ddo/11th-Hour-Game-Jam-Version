@@ -1,0 +1,11 @@
+complete = false
+progress = 0
+count = 0
+isactive = false
+list = []
+depth = -200
+lawnmowertimer = 0
+isdraggingpully = false
+pullpos = [660,360]
+pullposog = [660,360]
+pullangle = 0
