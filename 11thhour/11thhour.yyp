@@ -153,6 +153,7 @@
     {"id":{"name":"spr_credits","path":"sprites/spr_credits/spr_credits.yy",},},
     {"id":{"name":"spr_cutwire","path":"sprites/spr_cutwire/spr_cutwire.yy",},},
     {"id":{"name":"spr_deadbug","path":"sprites/spr_deadbug/spr_deadbug.yy",},},
+    {"id":{"name":"spr_done","path":"sprites/spr_done/spr_done.yy",},},
     {"id":{"name":"spr_doodadcomponentoff","path":"sprites/spr_doodadcomponentoff/spr_doodadcomponentoff.yy",},},
     {"id":{"name":"spr_doodadcomponenton","path":"sprites/spr_doodadcomponenton/spr_doodadcomponenton.yy",},},
     {"id":{"name":"spr_drawer_button","path":"sprites/spr_drawer_button/spr_drawer_button.yy",},},

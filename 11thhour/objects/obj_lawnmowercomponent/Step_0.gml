@@ -1,7 +1,4 @@
-if lawnmowertimer > 0 && lawnmowertimer != 1200 && !global.pause
-{
-	lawnmowertimer--
-}
+
 
 
 if lawnmowertimer == 1200

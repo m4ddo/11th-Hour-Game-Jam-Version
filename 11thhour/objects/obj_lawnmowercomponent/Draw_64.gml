@@ -48,7 +48,7 @@ if !mouse_check_button(mb_left)
 	isdraggingpully = false
 }
 
-if point_distance(pullposog[0],pullposog[1],pullpos[0],pullpos[1]) > 400
+if point_distance(pullposog[0],pullposog[1],pullpos[0],pullpos[1]) > 300
 {
 	isdraggingpully = false
 	lawnmowertimer += 120

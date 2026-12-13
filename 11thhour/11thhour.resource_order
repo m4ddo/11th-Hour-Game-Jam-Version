@@ -125,6 +125,7 @@
     {"name":"spr_credits","order":101,"path":"sprites/spr_credits/spr_credits.yy",},
     {"name":"spr_cutwire","order":24,"path":"sprites/spr_cutwire/spr_cutwire.yy",},
     {"name":"spr_deadbug","order":50,"path":"sprites/spr_deadbug/spr_deadbug.yy",},
+    {"name":"spr_done","order":111,"path":"sprites/spr_done/spr_done.yy",},
     {"name":"spr_doodadcomponentoff","order":45,"path":"sprites/spr_doodadcomponentoff/spr_doodadcomponentoff.yy",},
     {"name":"spr_doodadcomponenton","order":46,"path":"sprites/spr_doodadcomponenton/spr_doodadcomponenton.yy",},
     {"name":"spr_drawer_button","order":14,"path":"sprites/spr_drawer_button/spr_drawer_button.yy",},

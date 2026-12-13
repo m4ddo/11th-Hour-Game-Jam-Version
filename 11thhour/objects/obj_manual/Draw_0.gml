@@ -17,7 +17,7 @@ if currentpage == 1
 	var obj = obj_cutwirecomponent
 	var totalwires = array_length(obj.wirestocut)
 	
-	if totalwires > 0
+	if totalwires > 0 && !obj_cutwirecomponent.complete
 	{
 		var index =  min(array_length(obj.cutwires), totalwires -1)
 		var color_index = obj.wirestocut[index] - 1
@@ -27,6 +27,8 @@ if currentpage == 1
 			draw_sprite_ext(spr_wirecuttut,0,x,y,1,1,0,obj.colorlist[color_index],1)
 		}
 	}
+	if obj_cutwirecomponent.complete
+		draw_sprite(spr_done,0,x,y)
 	
 }
 if currentpage == 2
